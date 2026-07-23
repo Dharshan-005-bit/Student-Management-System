@@ -128,12 +128,6 @@ All endpoints except `/api/auth/**` require an `Authorization: Bearer <token>` h
 
 ## 📌 Notes
 
-This project is a source-code portfolio piece — GitHub Pages can only serve static files, so it can't host the live backend or database. To see it running, clone the repo and follow the steps above, or deploy the backend to a Java-friendly host (Render, Railway) and the frontend to GitHub Pages.
+This project is a source-code portfolio piece — GitHub Pages can only serve static files, so it can't host the live backend or database. To see it running, clone the repo and follow the steps above, or deploy the backend to a Java-friendly host and the frontend to GitHub Pages.
 
 ---
-
-## 👤 Author
-
-**Dharshan**
-Final-year B.Tech CSBS student | Java Full Stack Developer
-[GitHub](https://github.com/dharshan-005-bit) · [LinkedIn](#)
